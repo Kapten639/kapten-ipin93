@@ -1765,5 +1765,11 @@
         "key": "269",
         "expirydate": "15-06-2036",
         "Allowoffline": true
+      },
+      {
+        "device_id": "a0e728fbbe4bb6d4",
+        "key": "Akas PSN",
+        "expirydate": "15-06-2036",
+        "Allowoffline": true
       }
 ]
